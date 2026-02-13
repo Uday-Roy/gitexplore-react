@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Uday-Roy/gitexplore-react/static/css/main.4eb05916.css",
+    "main.js": "/Uday-Roy/gitexplore-react/static/js/main.e260c7fd.js",
+    "index.html": "/Uday-Roy/gitexplore-react/index.html",
+    "main.4eb05916.css.map": "/Uday-Roy/gitexplore-react/static/css/main.4eb05916.css.map",
+    "main.e260c7fd.js.map": "/Uday-Roy/gitexplore-react/static/js/main.e260c7fd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4eb05916.css",
+    "static/js/main.e260c7fd.js"
+  ]
+}
